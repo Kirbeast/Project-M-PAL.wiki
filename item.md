@@ -1,0 +1,16 @@
+# item
+*   **achamo**
+*   **cyborg**
+*   **joe**
+*   **joeshot**
+*   **kabigon**
+*   **latiaslatios**
+*   **lin**
+*   **manyula**
+*   **metagross**
+*   **nyarthshot**
+*   **pochama**
+*   **robinshot**
+*   **saki**
+*   **sakishot**
+*   **sakishot2**
