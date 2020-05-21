@@ -1,1 +1,2 @@
-Pf
+FIGHTER
+INFO2
