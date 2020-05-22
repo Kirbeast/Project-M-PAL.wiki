@@ -11,9 +11,9 @@
 #
 | PM Files | PAL Files |
 | --- | --- |
-| **[[FitDiddy.pac]]** | **[[FitDiddy.pac]]** |
+| **[[ft_diddy.rel]]** | **[[ft_diddy.rel]]** |
 
-**[[FitDiddy.pac]]**
+**[[ft_diddy.rel]]**
 1. [1] Section
 <ul>
 <ul>
