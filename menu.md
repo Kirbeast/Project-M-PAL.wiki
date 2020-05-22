@@ -1,6 +1,6 @@
 # menu
-*   **[collection]()**
-*   **[common]()**
-*   **[intro]()**
-*   **[msg]()**
-*   **[strap]()**
+* [[collection]]
+* [[common]]
+* [[intro]]
+* [[msg]]
+* [[strap]]
