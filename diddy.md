@@ -84,3 +84,8 @@
 | 41 82  	|
 |   PAL  	|
 | 41 82  	|
+#
+#### Required Codes
+* `Jab Input System (9019D080) [Magus]`
+* `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
+* `Custom Requirements v1.2 [Magus]`
