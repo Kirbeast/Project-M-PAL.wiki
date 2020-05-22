@@ -44,3 +44,8 @@
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 	|
 | PAL                                                                  	|
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 	|
+#
+#### Required Codes
+* `Jab Input System (9019D080) [Magus]`
+* `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
+* `Bit Variables Beyond 255 and Negative Offset Variables [Magus]`
