@@ -18,7 +18,7 @@
 1. [1] Section
 <ul>
 <ul>
-<li>offset 7DBC - offset 7DD3</li>
+<li>offset 7DBC</li>
 </ul>
 </ul>
 
@@ -32,7 +32,7 @@
 
 <ul>
 <ul>
-<li>offset 8285 - offset 829B</li>
+<li>offset 8285</li>
 </ul>
 </ul>
 
