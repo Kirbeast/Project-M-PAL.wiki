@@ -16,13 +16,13 @@
 #
 | PM Files | PAL Files |
 | --- | --- |
-| **[[FitDonkey.pac]]** | **[[FitDonkey.pac]]** |
+| **[[ft_donkey.rel]]** | **[[ft_donkey.rel]]** |
 
-**[[FitDonkey.pac]]**
+**[[ft_donkey.rel]]**
 1. [1] Section
 <ul>
 <ul>
-<li>offset 7FF8 - offset 800F</li>
+<li>offset 7FF8</li>
 </ul>
 </ul>
 
@@ -36,7 +36,7 @@
 
 <ul>
 <ul>
-<li>offset 84C1 - offset 84D7</li>
+<li>offset 84C1</li>
 </ul>
 </ul>
 
@@ -48,7 +48,7 @@
 |                                  PAL                                 	|
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 	|
 #
-#### Required Codes
+**[[Required Codes]]**
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
