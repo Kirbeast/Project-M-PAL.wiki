@@ -1,4 +1,3 @@
-# Captain Falcon
 | PM Files | PAL Files |  | Added with PAL
 | --- | --- | --- | --- |
 | **[[FitCaptain.pac]]** | **[[FitCaptain.pac]]** |  | FitCaptain01_de.pac |
