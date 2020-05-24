@@ -14,11 +14,7 @@
 
 **[[ft_diddy.rel]]**
 1. [1] Section
-<ul>
-<ul>
-<li>offset 7888 - offset 789F</li>
-</ul>
-</ul>
+    - offset 7888
 
 |                                    PM                                   	|
 |:-----------------------------------------------------------------------:	|
@@ -30,7 +26,7 @@
 
 <ul>
 <ul>
-<li>offset 7D51 - offset 7D67</li>
+<li>offset 7D51</li>
 </ul>
 </ul>
 
@@ -84,7 +80,7 @@
 |   PAL  	|
 | 41 82  	|
 #
-#### Required Codes
+**[[Required Codes]]**
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
