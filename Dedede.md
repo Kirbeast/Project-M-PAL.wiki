@@ -1,4 +1,3 @@
-# Dedede
 | PM Files | PAL files |
 | --- | --- |
 | **[[FitDedede.pac]]** | **[[FitDedede.pac]]**
