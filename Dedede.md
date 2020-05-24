@@ -14,13 +14,13 @@
 #
 | PM Files | PAL Files |
 | --- | --- |
-| **[[FitDedede.pac]]** | **[[FitDedede.pac]]** |
+| **[[ft_dedede.rel]]** | **[[ft_dedede.rel]]** |
 
-**[[FitDedede.pac]]**
+**[[ft_dedede.rel]]**
 1. [1] Section
 <ul>
 <ul>
-<li>offset 79CC - offset 79E3</li>
+<li>offset 79CC</li>
 </ul>
 </ul>
 
@@ -34,7 +34,7 @@
 
 <ul>
 <ul>
-<li>offset 7E95 - offset 79AB</li>
+<li>offset 7E95</li>
 </ul>
 </ul>
 
