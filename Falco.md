@@ -20,11 +20,7 @@
 
 **[[ft_falco.rel]]**
 1. [1] Section
-<ul>
-<ul>
-<li>offset 9164 - 917B</li>
-</ul>
-</ul>
+    - offset 9164
 
 |                                    PM                                   	|
 |:-----------------------------------------------------------------------:	|
@@ -36,7 +32,7 @@
 
 <ul>
 <ul>
-<li>offset 962D - 9643</li>
+<li>offset 962D</li>
 </ul>
 </ul>
 
@@ -50,7 +46,7 @@
 
 <ul>
 <ul>
-<li>offset A980 - A983</li>
+<li>offset A980</li>
 </ul>
 </ul>
 
@@ -64,7 +60,7 @@
 
 <ul>
 <ul>
-<li>offset 11080 - 1109F</li>
+<li>offset 11080</li>
 </ul>
 </ul>
 
@@ -76,7 +72,7 @@
 |                                               PAL                                               	|
 |                                                                                                 	|
 #
-#### Required Codes
+**[[Required Codes]]**
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
