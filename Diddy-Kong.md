@@ -1,4 +1,3 @@
-# Diddy Kong
 | PM Files | PAL files |
 | --- | --- |
 | **[[FitDiddy.pac]]** | **[[FitDiddy.pac]]**
