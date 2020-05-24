@@ -18,11 +18,7 @@
 
 **[[ft_dedede.rel]]**
 1. [1] Section
-<ul>
-<ul>
-<li>offset 79CC</li>
-</ul>
-</ul>
+    - offset 79CC
 
 |                                    PM                                   	|
 |:-----------------------------------------------------------------------:	|
@@ -60,7 +56,7 @@
 |   PAL  	|
 | 40 82  	|
 #
-#### Required Codes
+**[[Required Codes]]**
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
