@@ -3,7 +3,7 @@
 | **[[FitPopo.pac]]** | **[[FitPopo.pac]]** |
 | FitPopo06.pac |
 | FitPopo06.pcs |
-| FitPopoMotion.pac |
+| FitPopoMotionEtc.pac |
 
 
 **[[FitIceClimber.pac]]**
