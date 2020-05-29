@@ -28,7 +28,7 @@
 
 <ul>
 <ul>
-<li>offset offset C275</li>
+<li>offset C275</li>
 </ul>
 </ul>
 
@@ -42,7 +42,7 @@
 
 <ul>
 <ul>
-<li>offset offset E43F</li>
+<li>offset E43F</li>
 </ul>
 </ul>
 
