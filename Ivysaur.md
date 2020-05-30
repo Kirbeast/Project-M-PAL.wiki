@@ -1,6 +1,6 @@
-| PM Files | PAL Files |
-| --- | --- |
-| **[[FitPokeFushigisou.pac]]** | **[[FitPokeFushigisou.pac]]** |
+| PM Files | PAL Files | Added with PAL |
+| --- | --- | --- |
+**[[FitPokeFushigisou.pac]]** | **[[FitPokeFushigisou.pac]]** |
 | FitPokeFushigisou01.pac |
 | FitPokeFushigisou01.pcs |
 | FitPokeFushigisou02.pac |
@@ -15,6 +15,18 @@
 | FitPokeFushigisou06.pcs |
 | FitPokeFushigisouFinal.pac |
 | FitPokeFushigisouMotionEtc.pac |
+
+| FitPokeTrainerEff.pac | | FitPokeTrainer_de.pac |
+| | | FitPokeTrainer_en.pac |
+| | | FitPokeTrainer_es.pac |
+| | | FitPokeTrainer_fr.pac |
+| | | FitPokeTrainer_it.pac |
+| | | FitPokeTrainerFinal00.pac |
+| | | FitPokeTrainerFinal01.pac |
+| | | FitPokeTrainerFinal02.pac |
+| | | FitPokeTrainerFinal03.pac |
+| | | FitPokeTrainerFinal04.pac |
+| | | FitPokeTrainerFinalSpy.pac || 
 
 **[[FitPokeFushigisou.pac]]**
   1. Every sfx id
