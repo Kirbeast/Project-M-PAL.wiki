@@ -27,7 +27,7 @@
 | FitWarioMan11.pac |
 | FitWarioMan11.pcs |
 
-**[[FitWario.pac]]** **[[FitWarioMan.pac]]**
+**[[FitWario.pac FitWarioMan.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |

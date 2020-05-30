@@ -34,7 +34,7 @@
 | FitSheik06.pcs |
 | FitSheikMotionEtc.pac |
 
-**[[FitZelda.pac]]** **[[FitSheik.pac]]**
+**[[FitZelda.pac FitSheik.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |

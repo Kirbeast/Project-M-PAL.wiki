@@ -9,10 +9,7 @@
 | **[[FitZakoGirl.pac]]** | **[[FitZakoGirl.pac]]**
 | FitZakoGirlMotion.pac |
 
-**[[FitZakoBall.pac]]**
-**[[FitZakoBoy.pac]]**
-**[[FitZakoChild.pac]]**
-**[[FitZakoGirl.pac]]**
+**[[FitZakoBall.pac FitZakoBoy.pac FitZakoChild.pac FitZakoGirl.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |
