@@ -20,8 +20,17 @@
 | FitSamus08.pac |
 | FitSamus08.pcs |
 | FitSamusMotionEtc.pac |
+| |
+| **[[FitSZerosuit.pac]]** | **[[FitSZerosuit.pac]]** |
+| FitSZerosuit06.pac |
+| FitSZerosuit06.pcs |
+| FitSZerosuit07.pac |
+| FitSZerosuit07.pcs |
+| FitSZerosuit08.pac |
+| FitSZerosuit08.pcs |
+| FitSZerosuitMotionEtc.pac |
 
-**[[FitSamus.pac]]**
+**[[FitSamus.pac]]** **[[FitSZerosuit.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |
