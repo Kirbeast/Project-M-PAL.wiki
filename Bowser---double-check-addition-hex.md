@@ -5,9 +5,27 @@
 | FitKoopa07.pcs |
 | FitKoopaEtc.pac |
 | FitKoopaMotion.pac |
+|  |
+| **[[FitGKoopa.pac]]** | **[[FitGKoopa.pac]]** |
+| FitGKoopa01.pac |
+| FitGKoopa01.pcs |
+| FitGKoopa03.pac |
+| FitGKoopa03.pcs |
+| FitGKoopa04.pac |
+| FitGKoopa04.pcs |
+| FitGKoopa05.pac |
+| FitGKoopa05.pcs |
+| FitGKoopa06.pac |
+| FitGKoopa06.pcs |
+| FitGKoopa07.pac |
+| FitGKoopa07.pcs |
+| FitGKoopaDark.pac |
+| FitGKoopaDark.pcs |
+| FitGKoopaFake.pac |
+| FitGKoopaFake.pcs |
+| FitGKoopaMotion.pac |
 
-
-**[[FitKoopa.pac]]**
+**[[FitKoopa.pac FitGKoopa.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |
