@@ -2,8 +2,32 @@
 | --- | --- |
 | **[[FitWario.pac]]** | **[[FitWario.pac]]**
 | FitWarioMotionEtc.pac |
+| |
+| **[[FitWarioMan.pac]]** | **[[FitWarioMan.pac]]**
+| FitWarioMan01.pac |
+| FitWarioMan01.pcs |
+| FitWarioMan02.pac |
+| FitWarioMan02.pcs |
+| FitWarioMan03.pac |
+| FitWarioMan03.pcs |
+| FitWarioMan04.pac |
+| FitWarioMan04.pcs |
+| FitWarioMan05.pac |
+| FitWarioMan05.pcs |
+| FitWarioMan06.pac |
+| FitWarioMan06.pcs |
+| FitWarioMan07.pac |
+| FitWarioMan07.pcs |
+| FitWarioMan08.pac |
+| FitWarioMan08.pcs |
+| FitWarioMan09.pac |
+| FitWarioMan09.pcs |
+| FitWarioMan10.pac |
+| FitWarioMan10.pcs |
+| FitWarioMan11.pac |
+| FitWarioMan11.pcs |
 
-**[[FitWario.pac]]**
+**[[FitWario.pac]]** **[[FitWarioMan.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |
