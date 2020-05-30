@@ -16,8 +16,25 @@
 | FitZelda06.pac |
 | FitZelda06.pcs |
 | FitZeldaMotionEtc.pac |
+| |
+| **[[FitSheik.pac]]** | **[[FitSheik.pac]]** |
+| FitSheik00.pac |
+| FitSheik00.pcs |
+| FitSheik01.pac |
+| FitSheik01.pcs |
+| FitSheik02.pac |
+| FitSheik02.pcs |
+| FitSheik03.pac |
+| FitSheik03.pcs |
+| FitSheik04.pac |
+| FitSheik04.pcs |
+| FitSheik05.pac |
+| FitSheik05.pcs |
+| FitSheik06.pac |
+| FitSheik06.pcs |
+| FitSheikMotionEtc.pac |
 
-**[[FitZelda.pac]]**
+**[[FitZelda.pac]]** **[[FitSheik.pac]]**
   1. Every sfx id
 #
 | PM Files | PAL Files |
