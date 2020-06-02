@@ -12,7 +12,7 @@
 | FitLinkMotionEtc.pac |
 
 **[[FitLink.pac]]**
-  1. Every sfx id
+1. Every sfx id
 #
 | PM Files | PAL Files |
 | --- | --- |
@@ -30,9 +30,7 @@
 |                                  PAL                                    |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-offset 5AC1
-
-
+. offset 5AC1
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|
@@ -42,9 +40,7 @@ offset 5AC1
 |                                  PAL                                 |
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 |
 
-offset 9ACF
-
-
+. offset 9ACF
 
 |   PM   |
 |:------:|
@@ -54,9 +50,7 @@ offset 9ACF
 |   PAL  |
 | 18     |
 
-offset BE17
-
-
+. offset BE17
 
 |   PM   |
 |:------:|
@@ -66,9 +60,7 @@ offset BE17
 |   PAL  |
 | 02     |
 
-offset C1FB
-
-
+. offset C1FB
 
 |   PM   |
 |:------:|
@@ -78,9 +70,7 @@ offset C1FB
 |   PAL  |
 | 02     |
 
-offset 14013
-
-
+. offset 14013
 
 |   PM   |
 |:------:|
@@ -90,8 +80,7 @@ offset 14013
 |   PAL  |
 | 7D     |
 
-
-    - [offset 25B94](https://github.com/Kirbeast/Project-M-PAL/issues/17)
+    - [. offset 25B94](https://github.com/Kirbeast/Project-M-PAL/issues/17)
 
 |      PM     |
 |:-----------:|

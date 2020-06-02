@@ -22,7 +22,7 @@
 | FitPeachMotionEtc.pac |
 
 **[[FitPeach.pac]]**
-  1. Every sfx id
+1. Every sfx id
 #
 | PM Files | PAL Files |
 | --- | --- |
@@ -40,9 +40,7 @@
 |                                  PAL                                    |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-offset 8965
-
-
+. offset 8965
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|

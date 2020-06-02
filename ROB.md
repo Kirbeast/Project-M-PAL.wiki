@@ -10,7 +10,7 @@
 | FitRobotMotionEtc.pac |
 
 **[[FitRobot.pac]]**
-  1. Every sfx id
+1. Every sfx id
 #
 | PM Files | PAL Files |
 | --- | --- |
@@ -28,9 +28,7 @@
 |                                  PAL                                    |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-offset offset 72D5
-
-
+. offset . offset 72D5
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|
@@ -40,9 +38,7 @@ offset offset 72D5
 |                                  PAL                                 |
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 	
 
-offset offset 10307
-
-
+. offset . offset 10307
 
 |   PM   |
 |:------:|

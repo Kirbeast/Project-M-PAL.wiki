@@ -6,7 +6,7 @@
 | FitDiddyMotionEtc.pac
 
 **[[FitDiddy.pac]]**
-  1. Every sfx id
+1. Every sfx id
 #
 | PM Files | PAL Files |
 | --- | --- |
@@ -24,9 +24,7 @@
 |                                   PAL                                   |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-offset 7D51
-
-
+. offset 7D51
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|
@@ -36,9 +34,7 @@ offset 7D51
 |                                  PAL                                 |
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 |
 
-offset 9BC4
-
-
+. offset 9BC4
 
 |      PM     |
 |:-----------:|
@@ -48,9 +44,7 @@ offset 9BC4
 |     PAL     |
 | 4E 80 04 21 |
 
-offset E03C
-
-
+. offset E03C
 
 |      PM     |
 |:-----------:|
@@ -60,9 +54,7 @@ offset E03C
 |     PAL     |
 | 40 82 00 4C |
 
-offset 1019C
-
-
+. offset 1019C
 
 |   PM   |
 |:------:|

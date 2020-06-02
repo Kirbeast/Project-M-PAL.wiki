@@ -16,7 +16,7 @@
 | FitPikachuSpy06.pcs |
 
 **[[FitPikachu.pac]]**
-  1. Every sfx id
+1. Every sfx id
 #
 | PM Files | PAL Files |
 | --- | --- |
