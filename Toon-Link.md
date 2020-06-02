@@ -18,7 +18,7 @@
 
 **[[ft_toonlink.rel]]**
 
-. offset 47F8
+1. offset 47F8
 
 |                                    PM                                   |
 |:-----------------------------------------------------------------------:|
@@ -28,7 +28,7 @@
 |                                  PAL                                    |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-. offset 5AC1
+2. offset 5AC1
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|
@@ -38,7 +38,7 @@
 |                                  PAL                                 |
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 |
 
-. offset 9ACF
+3. offset 9ACF
 
 |   PM   |
 |:------:|
@@ -48,7 +48,7 @@
 |   PAL  |
 | 18     |
 
-. offset BE13
+4. offset BE13
 
 |   PM   |
 |:------:|
@@ -58,7 +58,7 @@
 |   PAL  |
 | 02     |
 
-. offset 1405F
+5. offset 1405F
 
 |   PM   |
 |:------:|
@@ -68,7 +68,7 @@
 |   PAL  |
 | 7D     |
 
-. offset C1F7
+6. offset C1F7
 
 |   PM   |
 |:------:|
@@ -78,7 +78,7 @@
 |   PAL  |
 | 02     |
 
-<a href="https://github.com/Kirbeast/Project-M-PAL/issues/17">. offset 25D0C</a>
+7. <a href="https://github.com/Kirbeast/Project-M-PAL/issues/17">offset 25D0C</a>
 
 |      PM     |
 |:-----------:|
