@@ -29,7 +29,7 @@
 
 **[[ft_roy.rel]]**
 1. [1] Section
-    - offset 9B
+. offset 9B
 
 |   PM   |
 |:------:|
