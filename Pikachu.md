@@ -23,7 +23,6 @@
 | **[[ft_pikachu.rel]]** | **[[ft_pikachu.rel]]** |
 
 **[[ft_pikachu.rel]]**
-    
 1. offset 85A8
 
 |                                    PM                                   |
