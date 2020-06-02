@@ -19,7 +19,7 @@
 | **[[ft_link.rel]]** | **[[ft_link.rel]]** |
 
 **[[ft_link.rel]]**
-1. [1] Section
+
 . offset 47F8
 
 |                                    PM                                   |
@@ -30,11 +30,9 @@
 |                                  PAL                                    |
 | 93 59 00 0C 93 79 00 10 93 99 00 14 93 B9 00 18 93 D9 00 1C 93 F9 00 20 |
 
-<ul>
-<ul>
-<li>offset 5AC1</li>
-</ul>
-</ul>
+offset 5AC1
+
+
 
 |                                  PM                                  |
 |:--------------------------------------------------------------------:|
@@ -44,11 +42,9 @@
 |                                  PAL                                 |
 | E4 FB 78 38 A0 00 4D 38 DF 01 34 38 E0 00 20 39 1F 01 B4 39 20 00 03 |
 
-<ul>
-<ul>
-<li>offset 9ACF</li>
-</ul>
-</ul>
+offset 9ACF
+
+
 
 |   PM   |
 |:------:|
@@ -58,11 +54,9 @@
 |   PAL  |
 | 18     |
 
-<ul>
-<ul>
-<li>offset BE17</li>
-</ul>
-</ul>
+offset BE17
+
+
 
 |   PM   |
 |:------:|
@@ -72,11 +66,9 @@
 |   PAL  |
 | 02     |
 
-<ul>
-<ul>
-<li>offset C1FB</li>
-</ul>
-</ul>
+offset C1FB
+
+
 
 |   PM   |
 |:------:|
@@ -86,11 +78,9 @@
 |   PAL  |
 | 02     |
 
-<ul>
-<ul>
-<li>offset 14013</li>
-</ul>
-</ul>
+offset 14013
+
+
 
 |   PM   |
 |:------:|
@@ -100,7 +90,7 @@
 |   PAL  |
 | 7D     |
 
-2. [5] Section
+
     - [offset 25B94](https://github.com/Kirbeast/Project-M-PAL/issues/17)
 
 |      PM     |
