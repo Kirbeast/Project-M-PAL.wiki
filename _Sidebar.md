@@ -1,1 +1,1 @@
-[[images/bowser.png]]
+# [Bowser](https://github.com/Kirbeast/Project-M-PAL/wiki/Bowser) [[images/bowser.png]]
