@@ -1,1 +1,0 @@
-[[images/bowser.png]]
