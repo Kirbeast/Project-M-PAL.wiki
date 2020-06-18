@@ -1,1 +1,4 @@
-# [Bowser](https://github.com/Kirbeast/Project-M-PAL/wiki/Bowser) [[images/bowser.png]]
+<details>
+  <summary>fighter</summary>
+[[Bowser]][[images/bowser.png]]
+</details>
