@@ -3,7 +3,7 @@
 [[images/fighter/mario.png]][[Mario]]<br/>
 [[images/fighter/donkey kong.png]][[Donkey Kong]]<br/>
 [[images/fighter/link.png]][[Link]]<br/>
-[[images/fighter/samus.png]][[Zero Suit Samus]][[Samus]]<br/>
+[[images/fighter/samus.png]][[images/fighter/zero suit samus.png]][[Samus]]<br/>
 [[images/fighter/yoshi.png]][[Yoshi]]<br/>
 [[images/fighter/kirby.png]][[Kirby]]<br/>
 [[images/fighter/fox.png]][[Fox]]<br/>
@@ -19,7 +19,7 @@
 [[images/fighter/game and watch.png]][[Game & Watch]]<br/>
 [[images/fighter/falco.png]][[Falco]]<br/>
 [[images/fighter/ganondorf.png]][[Ganondorf]]<br/>
-[[images/fighter/metaknight.png]][[Meta Kight]]<br/>
+[[images/fighter/metaknight.png]][[Meta Knight]]<br/>
 [[images/fighter/pit.png]][[Pit]]<br/>
 [[images/fighter/olimar.png]][[Olimar]]<br/>
 [[images/fighter/lucas.png]][[Lucas]]<br/>
