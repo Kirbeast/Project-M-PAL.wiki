@@ -1,41 +1,41 @@
 <details>
   <summary>fighter</summary>
-[[Mario]][[images/fighter/mario.png]]
-[[Donkey Kong]][[images/fighter/donkey_kong.png]]
-[[Link]][[images/fighter/link.png]]
-[[Samus]][[images/fighter/samus.png]]
-[[Yoshi]][[images/fighter/yoshi.png]]
-[[Kirby]][[images/fighter/kirby.png]]
-[[Fox]][[images/fighter/fox.png]]
-[[Pikachu]][[images/fighter/pikachu.png]]
-[[Luigi]][[images/fighter/luigi.png]]
-[[Captain Falcon]][[images/fighter/captain_falcon.png]]
-[[Ness]][[images/fighter/ness.png]]
-[[Bowser]][[images/fighter/bowser.png]][[images/fighter/giga bowser.png]]
-[[Peach]][[images/fighter/peach.png]]
-[[Zelda]][[images/fighter/zelda.png]][[images/fighter/shiek.png]]
-[[Ice Climbers]][[images/fighter/popo.png]][images/fighter/nana.png]]
-[[Marth]][[images/fighter/marth.png]]
-[[Game & Watch]][[images/fighter/game_&_watch.png]]
-[[Falco]][[images/fighter/falco.png]]
-[[Ganondorf]][[images/fighter/ganondorf.png]]
-[[MetaKight]][[images/fighter/metaknight.png]]
-[[Pit]][[images/fighter/pit.png]]
-[[Zero Suit Samus]][[images/fighter/zero_suit_samus.png]]
-[[Olimar]][[images/fighter/olimar.png]]
-[[Lucas]][[images/fighter/lucas.png]]
-[[Diddy Kong]][[images/fighter/diddy_kong.png]]
-[[Pokemon Trainter]][[images/fighter/pokemon_trainer.png]][[images/fighter/ivysaur.png]][[images/fighter/charizard.png]][[images/fighter/squirtle.png]]
-[[Dedede]][[images/fighter/dedede.png]]
-[[Lucario]][[images/fighter/lucario.png]]
-[[Ike]][[images/fighter/ike.png]]
-[[ROB]][[images/fighter/rob.png]]
-[[Jigglypuff]][[images/fighter/jigglypuff.png]]
-[[Wario]][[images/fighter/wario.png]][[images/fighter/wario-man.png]]
-[[Toonlink]][[images/fighter/toonlink.png]]
-[[Wolf]][[images/fighter/wolf.png]]
-[[Snake]][[images/fighter/snake.png]]
-[[Sonic]][[images/fighter/sonic.png]]
-[[Roy]][[images/fighter/roy.png]]
-[[Mewtwo]][[images/fighter/mewtwo.png]]
+[[images/fighter/mario.png]][[Mario]]<br/>
+[[images/fighter/donkey kong.png]][[Donkey Kong]]<br/>
+[[images/fighter/link.png]][[Link]]<br/>
+[[images/fighter/samus.png]][[Samus]]<br/>
+[[images/fighter/yoshi.png]][[Yoshi]]<br/>
+[[images/fighter/kirby.png]][[Kirby]]<br/>
+[[images/fighter/fox.png]][[Fox]]<br/>
+[[images/fighter/pikachu.png]][[Pikachu]]<br/>
+[[images/fighter/luigi.png]][[Luigi]]<br/>
+[[images/fighter/captain falcon.png]][[Captain Falcon]]<br/>
+[[images/fighter/ness.png]][[Ness]]<br/>
+[[images/fighter/bowser.png]][[images/fighter/giga bowser.png]][[Bowser]]<br/>
+[[images/fighter/peach.png]][[Peach]]<br/>
+[[images/fighter/zelda.png]][[images/fighter/sheik.png]][[Zelda]]<br/>
+[[images/fighter/popo.png]][[images/fighter/nana.png]][[Ice Climbers]]<br/>
+[[images/fighter/marth.png]][[Marth]]<br/>
+[[images/fighter/game and watch.png]][[Game & Watch]]<br/>
+[[images/fighter/falco.png]][[Falco]]<br/>
+[[images/fighter/ganondorf.png]][[Ganondorf]]<br/>
+[[images/fighter/metaknight.png]][[MetaKight]]<br/>
+[[images/fighter/pit.png]][[Pit]]<br/>
+[[images/fighter/zero suit samus.png]][[Zero Suit Samus]]<br/>
+[[images/fighter/olimar.png]][[Olimar]]<br/>
+[[images/fighter/lucas.png]][[Lucas]]<br/>
+[[images/fighter/diddy kong.png]][[Diddy Kong]]<br/>
+[[images/fighter/pokemon trainer.png]][[images/fighter/ivysaur.png]][[images/fighter/charizard.png]][[images/fighter/squirtle.png]][[Pokemon Trainer]]<br/>
+[[images/fighter/dedede.png]][[Dedede]]<br/>
+[[images/fighter/lucario.png]][[Lucario]]<br/>
+[[images/fighter/ike.png]][[Ike]]<br/>
+[[images/fighter/rob.png]][[ROB]]<br/>
+[[images/fighter/jigglypuff.png]][[Jigglypuff]]<br/>
+[[images/fighter/wario.png]][[images/fighter/wario-man.png]][[Wario]]<br/>
+[[images/fighter/toonlink.png]][[Toonlink]<]br/>
+[[images/fighter/wolf.png]][[Wolf]]<br/>
+[[images/fighter/snake.png]][[Snake]]<br/>
+[[images/fighter/sonic.png]][[Sonic]]<br/>
+[[images/fighter/roy.png]][[Roy]]<br/>
+[[images/fighter/mewtwo.png]][[Mewtwo]]
 </details>
