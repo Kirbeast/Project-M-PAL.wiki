@@ -16,7 +16,7 @@
 [[images/fighter/zelda.png]][[images/fighter/sheik.png]][[Zelda]]<br/>
 [[images/fighter/popo.png]][[images/fighter/nana.png]][[Ice Climbers]]<br/>
 [[images/fighter/marth.png]][[Marth]]<br/>
-[[images/fighter/game and watch.png]][[Game & Watch]]<br/>
+[[images/fighter/game and watch.png]][[Game and Watch]]<br/>
 [[images/fighter/falco.png]][[Falco]]<br/>
 [[images/fighter/ganondorf.png]][[Ganondorf]]<br/>
 [[images/fighter/metaknight.png]][[Meta Knight]]<br/>
@@ -24,6 +24,7 @@
 [[images/fighter/olimar.png]][[Olimar]]<br/>
 [[images/fighter/lucas.png]][[Lucas]]<br/>
 [[images/fighter/diddy kong.png]][[Diddy Kong]]<br/>
+[[images/fighter/mewtwo.png]][[Mewtwo]]<br/>
 [[images/fighter/pokemon trainer.png]][[images/fighter/ivysaur.png]][[images/fighter/charizard.png]][[images/fighter/squirtle.png]][[Pokemon Trainer]]<br/>
 [[images/fighter/dedede.png]][[Dedede]]<br/>
 [[images/fighter/lucario.png]][[Lucario]]<br/>
@@ -31,10 +32,10 @@
 [[images/fighter/rob.png]][[ROB]]<br/>
 [[images/fighter/jigglypuff.png]][[Jigglypuff]]<br/>
 [[images/fighter/wario.png]][[images/fighter/wario-man.png]][[Wario]]<br/>
+[[images/fighter/roy.png]][[Roy]]<br/>
 [[images/fighter/toonlink.png]][[Toon link]]<br/>
 [[images/fighter/wolf.png]][[Wolf]]<br/>
 [[images/fighter/snake.png]][[Snake]]<br/>
 [[images/fighter/sonic.png]][[Sonic]]<br/>
-[[images/fighter/roy.png]][[Roy]]<br/>
-[[images/fighter/mewtwo.png]][[Mewtwo]]
+[[images/fighter/fighting alloy team.png]][[Fighting Alloy Team]]
 </details>
