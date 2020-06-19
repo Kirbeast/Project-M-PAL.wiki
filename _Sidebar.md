@@ -32,7 +32,7 @@
 [[images/fighter/rob.png]][[ROB]]<br/>
 [[images/fighter/jigglypuff.png]][[Jigglypuff]]<br/>
 [[images/fighter/wario.png]][[images/fighter/wario-man.png]][[Wario]]<br/>
-[[images/fighter/toonlink.png]][[Toonlink]<]br/>
+[[images/fighter/toonlink.png]][[Toonlink]]<br/>
 [[images/fighter/wolf.png]][[Wolf]]<br/>
 [[images/fighter/snake.png]][[Snake]]<br/>
 [[images/fighter/sonic.png]][[Sonic]]<br/>
