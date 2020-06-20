@@ -5,7 +5,7 @@
 | FitPopo06.pcs |
 | FitPopoMotionEtc.pac |
 
-**[[FitIceClimber.pac]]**
+**[[FitPopo.pac]]**
 1. Every sfx id
 #
 | PM Files | PAL Files |
