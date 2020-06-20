@@ -1,6 +1,6 @@
 <details>
   <summary>fighter</summary>
-[[images/fighter/mario.png]][[Mario]]<br/>
+<b>[[images/fighter/mario.png]][[Mario]]<br/>
 [[images/fighter/donkey kong.png]][[Donkey Kong]]<br/>
 [[images/fighter/link.png]][[Link]]<br/>
 [[images/fighter/samus.png]][[images/fighter/zero suit samus.png]][[Samus]]<br/>
@@ -37,5 +37,5 @@
 [[images/fighter/wolf.png]][[Wolf]]<br/>
 [[images/fighter/snake.png]][[Snake]]<br/>
 [[images/fighter/sonic.png]][[Sonic]]<br/>
-[[images/fighter/fighting alloy team.png]][[Fighting Alloy Team]]
+[[images/fighter/fighting alloy team.png]][[Fighting Alloy Team]]<b/>
 </details>
