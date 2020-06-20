@@ -84,9 +84,9 @@
 |:-----------:|
 | [[FF E7 98 EC]] |
 |    NTSC-U   |
-| 00 1D [[A9 68]] |
+| [[00 1D A9 68]] |
 |     PAL     |
-| 00 1D [[B0 14]] |
+| [[00 1D B0 14]] |
 #
 **Required Codes**
 * `Jab Input System (9019D080) [Magus]`
