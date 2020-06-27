@@ -1,6 +1,6 @@
 <details>
   <summary>fighter</summary>
-<b>[[images/fighter/mario.png]][[Mario]]<br/>
+[[images/fighter/mario.png]][[Mario]]<br/>
 [[images/fighter/donkey kong.png]][[Donkey Kong]]<br/>
 [[images/fighter/link.png]][[Link]]<br/>
 [[images/fighter/samus.png]][[images/fighter/zero suit samus.png]][[Samus]]<br/>
@@ -19,6 +19,7 @@
 [[images/fighter/game and watch.png]][[Game and Watch]]<br/>
 [[images/fighter/falco.png]][[Falco]]<br/>
 [[images/fighter/ganondorf.png]][[Ganondorf]]<br/>
+[[images/fighter/wario.png]][[images/fighter/wario-man.png]][[Wario]]<br/>
 [[images/fighter/metaknight.png]][[Meta Knight]]<br/>
 [[images/fighter/pit.png]][[Pit]]<br/>
 [[images/fighter/olimar.png]][[Olimar]]<br/>
@@ -31,11 +32,10 @@
 [[images/fighter/ike.png]][[Ike]]<br/>
 [[images/fighter/rob.png]][[ROB]]<br/>
 [[images/fighter/jigglypuff.png]][[Jigglypuff]]<br/>
-[[images/fighter/wario.png]][[images/fighter/wario-man.png]][[Wario]]<br/>
 [[images/fighter/roy.png]][[Roy]]<br/>
 [[images/fighter/toonlink.png]][[Toon link]]<br/>
 [[images/fighter/wolf.png]][[Wolf]]<br/>
 [[images/fighter/snake.png]][[Snake]]<br/>
 [[images/fighter/sonic.png]][[Sonic]]<br/>
-[[images/fighter/fighting alloy team.png]][[Fighting Alloy Team]]<b/>
+[[images/fighter/fighting alloy team.png]][[Fighting Alloy Team]]
 </details>
