@@ -73,4 +73,5 @@
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
+* `Memory Extention for FighterXResource2 [Dantarion]`
 * `Custom Requirements v1.2 [Magus]`
