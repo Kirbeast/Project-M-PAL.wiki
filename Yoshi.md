@@ -70,3 +70,4 @@
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
+* `Yoshi Eggs are Costume Based v1.1 [ds22]`
