@@ -98,3 +98,4 @@
 * `Jab Input System (9019D080) [Magus]`
 * `Slow Turn is Able to Trigger a Fast Turn on 2nd Frame [Magus] `
 * `LA Variables Expansion System [Magus]`
+* `Bit Variables Beyond 255 and Negative Offset Variables [Magus]`
